@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5241390801276359645
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8179031434132328423, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_Name
+      value: PiattosSourCream
+      objectReference: {fileID: 0}
+    - target: {fileID: 8179031434132328423, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_TagString
+      value: Chips
+      objectReference: {fileID: 0}
+    - target: {fileID: 8278605234870786553, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6191716412420617325, guid: 8b27bb68a4e6a4f8fbce837cc3d31a94, type: 3}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 93.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 87.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1866.9077
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 221.39581
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8766807550631569652, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: itemType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: soundName
+      value: DragChipsNBiscuits
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: displayName
+      value: Piatata
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: supplementaryNameInfo
+      value: ', yung sour cream'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: matchingObject.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: 'matchingObject.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3019683270384761137, guid: 8b3caf7e668334142bb768532ee7ea64, type: 3}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: 'matchingObject.Array.data[1]'
+      value: 
+      objectReference: {fileID: 316445642391207088, guid: 09aaaa77a5e46481e916577d097979aa, type: 3}
+    - target: {fileID: 8827064087478928757, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}
+      propertyPath: 'matchingObject.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1524427694522343999, guid: 3e69fc256990b4dde913706173651873, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e0fb3adadb2cb496581fcee0f0843491, type: 3}

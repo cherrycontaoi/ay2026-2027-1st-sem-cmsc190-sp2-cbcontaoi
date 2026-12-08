@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 408dc5927b85e45149ab3df9647326bd, type: 3}
+  m_Name: NanaySmallTalk1
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - Lydia...
+  - Ah... ikaw na ba yung panganay ni Lydia?
+  - Ang laki laki mo na!
+  - Bihira ka nalang ata lumabas, ngayon malang ulit kita nakita.
+  - Ikaw yung makulit na bata noon.
+  - Ikaw nga yun!
+  linesToAutoProgress: 010001010000
+  endLines: 000000000001
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  dialogueType: 0
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Ah, opo hehe...
+    nextDialogueIndices: 02000000
+  - dialogueIndex: 4
+    choices:
+    - Hehe... Ako nga po siguro.
+    nextDialogueIndices: 05000000

@@ -1,0 +1,285 @@
+fileFormatVersion: 2
+guid: 4955d4a6320c44a769ebff2e89e9e39d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6474158094758069028
+    second: calculator 1_0
+  - first:
+      213: -8433094052436640786
+    second: calculator 1_1
+  - first:
+      213: 1875748879210411628
+    second: calculator 1_2
+  - first:
+      213: -6728456001712082106
+    second: calculator 1_3
+  - first:
+      213: -999045523708716182
+    second: calculator 1_4
+  - first:
+      213: -7837838675282605291
+    second: calculator 1_5
+  - first:
+      213: -1250449927556270711
+    second: calculator 1_6
+  - first:
+      213: 216652545949799131
+    second: calculator 1_7
+  - first:
+      213: -1990585754779711110
+    second: calculator 1_8
+  - first:
+      213: 5424846035589669900
+    second: calculator 1_9
+  - first:
+      213: 3479475645425352963
+    second: calculator 1_10
+  - first:
+      213: -3447957812226116255
+    second: calculator 1_11
+  - first:
+      213: -5290125260589202372
+    second: calculator 1_12
+  - first:
+      213: -6285250486270746764
+    second: calculator 1_13
+  - first:
+      213: -609607125243123836
+    second: calculator 1_14
+  - first:
+      213: -4815563608800140587
+    second: calculator 1_15
+  - first:
+      213: -6140878168611743189
+    second: calculator 1_16
+  - first:
+      213: -4444797649934751019
+    second: calculator 1_17
+  - first:
+      213: -2078601445633460292
+    second: calculator 1_18
+  - first:
+      213: 1232724230332178902
+    second: calculator 1_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: calculator
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 49
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcb93ea38b2726a0800000000000000
+      internalID: -6474158094758069028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: clear
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 70
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebfd07c3a1a7fa80800000000000000
+      internalID: -8433094052436640786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: num
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 56
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c667c21eaaff70a10800000000000000
+      internalID: 1875748879210411628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: op
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 58
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6433b135ae8bf92a0800000000000000
+      internalID: -6728456001712082106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bc841d232d7b64670b5b8ec7e37828dd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      calculator: -6474158094758069028
+      calculator 1_10: 3479475645425352963
+      calculator 1_11: -3447957812226116255
+      calculator 1_12: -5290125260589202372
+      calculator 1_13: -6285250486270746764
+      calculator 1_14: -609607125243123836
+      calculator 1_15: -4815563608800140587
+      calculator 1_16: -6140878168611743189
+      calculator 1_17: -4444797649934751019
+      calculator 1_18: -2078601445633460292
+      calculator 1_19: 1232724230332178902
+      calculator 1_4: -999045523708716182
+      calculator 1_5: -7837838675282605291
+      calculator 1_6: -1250449927556270711
+      calculator 1_7: 216652545949799131
+      calculator 1_8: -1990585754779711110
+      calculator 1_9: 5424846035589669900
+      clear: -8433094052436640786
+      num: 1875748879210411628
+      op: -6728456001712082106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

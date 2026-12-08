@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 408dc5927b85e45149ab3df9647326bd, type: 3}
+  m_Name: TotoSmallTalk2
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - Good morning!
+  - Ay, grabe naman ka naman!
+  - May pambayad na ako! May raket akong nakuha noong isang araw.
+  - Isusumbong kita kay Tita Lydia.
+  linesToAutoProgress: 00010000
+  endLines: 00000001
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  dialogueType: 0
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - Bawal na raw po umutang sabi ni Mama...
+    nextDialogueIndices: 01000000
+  - dialogueIndex: 2
+    choices:
+    - Biro lang po hehe.
+    nextDialogueIndices: 03000000

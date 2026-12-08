@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 408dc5927b85e45149ab3df9647326bd, type: 3}
+  m_Name: LuzSmallTalk1
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - Mare...
+  - Ay! Ikaw pala yan. Nasaan si Mama mo?
+  - Ganun ba?
+  - Mabuti at nasaktuhan kita. Bihira na kita makita eh.
+  - Kamusta ka naman?
+  - Mabuti at nag-aaral ka pa rin.
+  - Yung ka-edad mo na anak ni Ben, tumigil na.
+  - Nakikisaka na rin sa tatay niya.
+  - Sana nga'y maayos ang kalagayan nila.
+  linesToAutoProgress: 010001010001010000
+  endLines: 000000000000000001
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  dialogueType: 0
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Lumabas po siya Tita eh...
+    nextDialogueIndices: 02000000
+  - dialogueIndex: 4
+    choices:
+    - Okay naman po.
+    - Sakto lang po
+    nextDialogueIndices: 0500000005000000
+  - dialogueIndex: 7
+    choices:
+    - Baka okay naman po ang kinikita nila doon...
+    - Mabuti po at natuto rin siyang magtanim.
+    nextDialogueIndices: 0800000008000000

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 408dc5927b85e45149ab3df9647326bd, type: 3}
+  m_Name: SmallTalk1
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - Hello!
+  - Maghuhulog kayo ngayong araw?
+  - Ang bait mo talaga!
+  - Thank you so much
+  - Pwede naman!
+  - Pero may patong na sa mga susunod na araw.
+  - Tatlong piso, ha?
+  - Salamat!
+  linesToAutoProgress: 0100010001000000
+  endLines: 0000000100000001
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  dialogueType: 0
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - Ay! Opo.
+    - Pwede po bang bukas nalang?
+    nextDialogueIndices: 0200000004000000
